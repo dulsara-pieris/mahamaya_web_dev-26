@@ -5,25 +5,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@font-face {
-    font-family: 'Halftone';
-    src: url('assets/fonts/halftonejo/HalftoneJo.otf');
-}
-.hero {
-    position: relative;
-}
-.hero h1 {
-    font-family: 'Halftone', 'Courier New', Courier, monospace;
-    text-align: center;
-    font-size: 15vh;
-    text-shadow: #ff00e6 15px 0 0;
-}
-.hero p {
-    text-align: center;
-    font-size: 3vh;
-    position: relative;
-    top: -10vh;
-}
 
 @theme inline {
     --font-heading: var(--font-sans);

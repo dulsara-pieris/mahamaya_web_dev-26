@@ -7,11 +7,17 @@ function App() {
 
   return (
     <>
-      <PixelBlast />
+    <main className='page'>
+
       <div className='hero'>
+        <PixelBlast
+        style={{ position: 'absolute', inset: 0 }}/>
+        
         <h1>Open one</h1>
         <p>SYNAPSNEX presents</p>
       </div>
+
+    </main>
     </>
   )
 }
