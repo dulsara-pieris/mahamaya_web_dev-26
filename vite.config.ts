@@ -10,6 +10,7 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
+  base: '/mahamaya_web_dev-26/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
