@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import PixelBlast from './components/PixelBlast';
+import Phone from './components/Phone3D';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -43,6 +44,7 @@ function App() {
         
         <h1>Open one</h1>
         <p>SYNAPSNEX presents phone with no boundaries</p>
+        <Phone />
       </div>
 
     </main>
