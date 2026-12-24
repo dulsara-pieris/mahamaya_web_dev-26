@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>mahamaya</title>
+    <script>
+      // GitHub Pages has no SPA fallback: bounce deep links to the app root,
+      // where index.html restores the requested path before React Router mounts.
+      sessionStorage.setItem('redirect', location.pathname + location.search + location.hash);
+      location.replace('/mahamaya_web_dev-26/');
+    </script>
+  </head>
+  <body></body>
+</html>

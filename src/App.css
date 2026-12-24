@@ -1,0 +1,528 @@
+/* ######################### */
+/* COLOURS */
+/* ######################### */
+:root {
+    --primary: #1E1E2E;
+    --accent: #ff36e4;
+    --text: #f8f4f0;
+}
+
+/* ######################### */
+/* FONTS */
+/* ######################## */
+@font-face {
+    font-family: 'Halftone';
+    src: url('assets/fonts/halftonejo/HalftoneJo.otf');
+}
+@font-face {
+    font-family: 'Nasalization';
+    src: url('./assets/fonts/nasalization-free/Nasalization.otf')
+}
+@font-face {
+    font-family: 'audex';
+    src: url('assets/fonts/audex/Audex-Regular.ttf');
+}
+
+/* ####################### */
+/* SCROLL BAR */
+/* ####################### */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: linear-gradient(
+        180deg,
+        #d8b8e8,
+        #a77bbd,
+        #6c1b68
+    );
+    border-radius: 20px;
+    border: 1px solid #17121b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #e5c9f2;
+}
+/* FIREFOX FALLBACK */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #a77bbd #17121b;
+    box-sizing: border-box;
+}
+
+
+
+* {
+    color: var(--text);
+    font-family: 'Nasalization', 'Courier New', Courier, monospace;
+}
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+main {
+    background-color: var(--primary) !important;
+}
+.page {
+    position: relative;
+    min-height: 200vh;
+    min-width: 100vw;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 0;
+}
+
+.background__ascii {
+    width: 100%;
+    height: 600px;
+    position: relative;
+}
+
+.hero__title {
+    width: 100%;
+    height: 480px;
+    position: relative;
+}
+
+.hero {
+    position: absolute;
+    top: 20vh;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    text-align: center;
+    pointer-events: none;
+}
+
+.main-text::after {
+    text-shadow:  15px 0 0;
+}
+
+.hero p {
+    margin: -1vh 0 0;
+    font-family: 'Nasalization', 'Courier New', Courier, monospace;
+    font-size: 3vh;
+    font-weight: bold;
+    color: var(--text);
+}
+.warning {
+    text-shadow: 3px 0 3px #ff0000;
+}
+
+.phone-canvas-wrap {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.phone-canvas-wrap canvas {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+}
+
+.box-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+    top: 120vh;
+}
+.box-container .box {
+    min-height: 300px;
+    background-color: #0000002f;
+    backdrop-filter: blur(10px) saturate(160%);
+    -webkit-backdrop-filter: blur(10px) saturate(160%);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 2vw;
+    border: var(--accent) solid 1px;
+    z-index: 1;
+}
+.box-container .box h1 {
+    font-size: 3.3vh;
+    font-family: 'audex', 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-top: 4vh;
+    color: var(--text);
+    text-shadow: 1px 0px 0px #00ff00;
+}
+.box-container .box p {
+    color: var(--accent);
+    font-family: 'Nasalization', 'Courier New', Courier, monospace;
+    position: absolute;
+    bottom: 7vh;
+    text-align: center;
+    padding: 1vw;
+    margin: 1px;
+    overflow: scroll;
+}
+nav {
+    position: fixed;
+    display: flex;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 3vw;
+    background-color: #0000002f;
+    backdrop-filter: blur(20px);
+    z-index: 100;
+    min-width: 80vw;
+    padding: 2vw;
+    border-radius: 15px;
+    border: solid 1px var(--accent);
+}
+.nav-link {
+    position: absolute;
+    right: 4vw;
+    display: flex;
+    justify-content: center;
+    gap: 5vw;
+}
+nav>a {
+    color: #f8f4f0;
+}
+
+/* ###################### */
+/* WHY */
+/* ###################### */
+.why {
+    padding: 3vw;
+    margin: 3vw;
+    position: relative;
+    top: 110vh;
+}
+.why h1 {
+    font-size: 4.6vw;
+    font-family: 'audex', 'Courier New', Courier, monospace;
+}
+.why p {
+    font-size: 2vw;
+}
+.why__canvas {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    z-index: 0;
+}
+
+.behind-3D-reveal {
+    position: absolute;
+    top: -100vh;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ###################### */
+/* BUY WAIT THING */
+/* ###################### */
+.waitlist-box {
+    width: 80vw;
+    height: 60vh;
+    background-color: #17121bb7;
+    backdrop-filter: blur(5px);
+    z-index: 2;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 80vh;
+    border-radius: 15px;
+    border: solid 1px var(--accent);
+}
+.bg-wait {
+    position: absolute;
+    margin: 0;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 30vw;
+    overflow: hidden;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 15px;
+    border-right: solid 1px var(--accent);
+}
+
+.form-wait {
+    margin-left: 33vw;
+    position: absolute;
+    top: 4vh;
+}
+.form-wait h1 {
+    font-family: 'audex', 'Courier New', Courier, monospace;
+    font-size: 4vh;
+}
+form {
+    margin-top: 4vh;
+}
+.form-wait input {
+    border: solid 1px var(--accent);
+    border-radius: 5px;
+    padding: 7px;
+    min-width: 30vw;
+}
+.form-wait button {
+    margin: 10px;
+    padding: 10px;
+    border: solid 1px  var(--accent);
+    border-radius: 15px;
+    background-color: var(--primary);
+}
+
+/* ################### */
+/* CONTRIBUTION IDK WHAT TO ADD */
+/*/ ###################  */
+.contri {
+    position: absolute;
+    top: 220vh;
+    background-color: #0000002f;
+    width: 80vw;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4vw;
+    border-radius: 15px;
+    border: 1px solid var(--accent);
+    margin-bottom: 10vh !important;
+}
+.contri h1{
+    font-family: 'audex';
+    font-size: 2.3vw;
+    -webkit-text-stroke: 1px var(--accent);
+    backdrop-filter: blur(7px);
+}
+
+.contri .bg > div {
+    position: absolute;
+    margin: 0;
+    top: 0;
+    left: 0;
+    height: 70vh;
+    width: 30% !important;
+    overflow: hidden;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 15px;
+    border-right: solid 1px var(--accent);
+    overflow: hidden !important;
+    height: 100%;
+}
+
+.contri .not-bg {
+    position: relative;
+    z-index: 1;
+    margin-left: 35%;
+    padding: 3rem;
+}
+
+.contri input {
+    border: solid 1px var(--accent);
+    border-radius: 5px;
+    padding: 7px;
+    min-width: 30vw;
+}
+.contri button {
+    margin: 10px;
+    padding: 10px;
+    border: solid 1px  var(--accent);
+    border-radius: 15px;
+    background-color: var(--primary);
+}
+.contri textarea {
+    border: solid 1px var(--accent);
+    border-radius: 5px;
+    padding: 7px;
+    min-width: 30vw;
+}
+
+
+img,
+canvas {
+    max-width: 100%;
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+    .page {
+        min-width: 0;
+        width: 100%;
+    }
+    nav {
+        width: calc(100% - 24px);
+        min-width: 0;
+        margin: 12px;
+        padding: 14px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .nav-link {
+        position: static;
+        gap: 16px;
+        align-items: center;
+    }
+    nav a {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .hero {
+        top: 20vh;
+        padding: 0 16px;
+    }
+    .hero p {
+        font-size: clamp(12px, 3vw, 18px);
+    }
+    .box-container {
+        grid-template-columns: 1fr;
+        width: 90%;
+        margin: 0 auto;
+        gap: 20px;
+        top: 100vh
+    }
+    .box-container .box {
+        position: relative;
+        min-height: 200px;
+        margin: 0;
+        padding: 24px;
+    }
+    .box-container .box h1 {
+        font-size: clamp(20px, 5vw, 28px);
+        margin-top: 12px;
+    }
+    .box-container .box p {
+        position: static;
+        font-size: 13px;
+        padding: 0;
+        margin-top: 24px;
+    }
+
+    .why {
+        top: 0;
+        margin: 75vh 5% 0;
+        padding: 20px 0;
+    }
+    .why h1 {
+        font-size: clamp(28px, 7vw, 44px);
+    }
+    .why p {
+        font-size: clamp(14px, 3.5vw, 18px);
+        line-height: 1.6;
+    }
+    .why__canvas {
+        height: 65vh;
+    }
+    .behind-3D-reveal {
+        top: -65vh;
+        height: 65vh;
+    }
+
+    .waitlist-box {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 90%;
+        height: auto;
+        min-height: 0;
+        margin: 75vh auto 40px;
+        padding-bottom: 20px;
+        overflow: hidden;
+    }
+    .bg-wait {
+        position: relative;
+        width: 100%;
+        height: 190px;
+        border-radius: 0;
+        border-right: 0;
+        border-bottom: 1px solid var(--accent);
+    }
+    .form-wait {
+        position: relative;
+        top: auto;
+        margin: 0;
+        padding: 24px;
+    }
+    .form-wait h1 {
+        font-size: clamp(22px, 6vw, 32px);
+    }
+    .form-wait input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contri {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 90%;
+        margin: 40px auto;
+        padding: 0;
+        overflow: hidden;
+    }
+    .contri .bg {
+        position: relative;
+        width: 100%;
+        height: 190px;
+    }
+    .contri .bg > div {
+        position: relative;
+        width: 100% !important;
+        height: 190px !important;
+        border-right: 0;
+        border-bottom: 1px solid var(--accent);
+        border-radius: 0;
+    }
+    .contri .not-bg {
+        margin-left: 0;
+        padding: 24px;
+    }
+    .contri h1 {
+        font-size: clamp(20px, 5vw, 30px);
+    }
+    .contri input,
+    .contri textarea {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+    nav {
+        padding: 12px 10px;
+    }
+    .nav-link {
+        gap: 10px;
+    }
+    nav a {
+        font-size: 10px;
+    }
+    .hero {
+        top: 22vh;
+    }
+    .why__canvas {
+        height: 55vh;
+    }
+    .behind-3D-reveal {
+        top: -55vh;
+        height: 55vh;
+    }
+    .bg-wait,
+    .contri .bg,
+    .contri .bg > div {
+        height: 150px !important;
+    }
+    .form-wait,
+    .contri .not-bg {
+        padding: 18px;
+    }
+}
