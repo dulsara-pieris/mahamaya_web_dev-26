@@ -34,15 +34,15 @@ function Home() {
       <div className="box-container">
         <div className="box">
           <h1>Open-Source software & Hardware</h1>
-          <p>Inspect the schematics, fork the firmware, build it yourself.</p>
+          <p>buit for nerds only test hello</p>
         </div>
         <div className="box">
           <h1>Most Customizable commercial phone</h1>
-          <p>Swap modules, themes, and components without fighting the OS.</p>
+          <p>buit for nerds only test hello</p>
         </div>
         <div className="box">
           <h1>#1 Computer Nerds' Choice</h1>
-          <p>Built for people who read datasheets for fun.</p>
+          <p>buit for nerds only test hello</p>
         </div>
       </div>
     </>
