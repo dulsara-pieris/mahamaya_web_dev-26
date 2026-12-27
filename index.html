@@ -5,10 +5,17 @@
     <link rel="icon" type="image/svg+xml" href="/mahamaya_web_dev-26/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>mahamaya</title>
-    <script type="module" crossorigin src="/mahamaya_web_dev-26/assets/index-QZrp1onr.js"></script>
-    <link rel="stylesheet" crossorigin href="/mahamaya_web_dev-26/assets/index-BM2nsgfP.css">
+    <script type="module" crossorigin src="/mahamaya_web_dev-26/assets/index-C6l0Q8Vu.js"></script>
+    <link rel="stylesheet" crossorigin href="/mahamaya_web_dev-26/assets/index-K3oGhm6g.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      const redirect = sessionStorage.getItem('redirect');
+      if (redirect) {
+        sessionStorage.removeItem('redirect');
+        history.replaceState(null, '', redirect);
+      }
+    </script>
   </body>
 </html>
