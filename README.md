@@ -12,11 +12,17 @@ Also this is a web site for a imaginery phone called Open One (Open source phone
 
 ## Tech stack
 -HTML
+
 -CSS
+
 -Typescript
+
 -React
+
 -Three JS
+
 -Tailwind as a dependency I hate using it :(
+
 -reactbits.dev (got stuff recomend a lot)
 
 
