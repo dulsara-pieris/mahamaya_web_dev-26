@@ -7,8 +7,9 @@ Also this is a web site for a imaginery phone called Open One (Open source phone
 
 ## Preview
 
-![Website homepage](https://dulsara-pieris.github.io/mahamaya_web_dev-26/)
+[Website homepage](https://dulsara-pieris.github.io/mahamaya_web_dev-26/)
 
+![Homepage](screenshots/home.png)
 
 ## Tech stack
 -HTML
